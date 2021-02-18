@@ -1,5 +1,3 @@
-# File type supported
-
 Idea behind Notepack is to support any file which would be treated as a note. Currently files are supported:
 
 Name | Extension | Mode
