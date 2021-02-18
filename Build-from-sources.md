@@ -1,5 +1,3 @@
-# Build from sources
-
 If you don't want to use build binaries you can build Notepack from source by yourself. 
 
 #### Tools:
